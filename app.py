@@ -1,6 +1,5 @@
 """
 Advanced Customer Churn Intelligence & Retention Command Center
-Replace your existing `app.py` with this file.
 Run locally: streamlit run app.py
 """
 
