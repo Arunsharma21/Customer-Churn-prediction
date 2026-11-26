@@ -51,3 +51,7 @@ streamlit run app.py
 docker build -t customer-churn-app .
 docker run -p 8501:8501 customer-churn-app
 ```
+
+
+### Link to use this 
+https://customer-churn-prediction-oh3.streamlit.app/
