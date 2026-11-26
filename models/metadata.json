@@ -1,0 +1,203 @@
+{
+  "best_model": "Random Forest",
+  "leaderboard": {
+    "Logistic Regression": {
+      "roc_auc": 0.9029,
+      "accuracy": 0.8259,
+      "f1": 0.82
+    },
+    "Random Forest": {
+      "roc_auc": 1.0,
+      "accuracy": 0.9988,
+      "f1": 0.9988
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.9998,
+      "accuracy": 0.9964,
+      "f1": 0.9962
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9988,
+    "roc_auc": 1.0,
+    "f1_score": 0.9988,
+    "confusion_matrix": [
+      [
+        6774,
+        2
+      ],
+      [
+        13,
+        6086
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9980845734492412,
+        "recall": 0.9997048406139315,
+        "f1-score": 0.9988940499889405,
+        "support": 6776.0
+      },
+      "1": {
+        "precision": 0.9996714848883048,
+        "recall": 0.9978685030332841,
+        "f1-score": 0.9987691802740625,
+        "support": 6099.0
+      },
+      "accuracy": 0.9988349514563106,
+      "macro avg": {
+        "precision": 0.998878029168773,
+        "recall": 0.9987866718236078,
+        "f1-score": 0.9988316151315015,
+        "support": 12875.0
+      },
+      "weighted avg": {
+        "precision": 0.9988363072641421,
+        "recall": 0.9988349514563106,
+        "f1-score": 0.9988348981139082,
+        "support": 12875.0
+      }
+    }
+  },
+  "top_features": [
+    {
+      "feature": "Payment Delay",
+      "importance": 0.4365
+    },
+    {
+      "feature": "Support Calls",
+      "importance": 0.1663
+    },
+    {
+      "feature": "Tenure",
+      "importance": 0.1142
+    },
+    {
+      "feature": "Usage Frequency",
+      "importance": 0.085
+    },
+    {
+      "feature": "Total Spend",
+      "importance": 0.0501
+    },
+    {
+      "feature": "Age",
+      "importance": 0.0402
+    },
+    {
+      "feature": "Gender_Male",
+      "importance": 0.032
+    },
+    {
+      "feature": "Gender_Female",
+      "importance": 0.0297
+    },
+    {
+      "feature": "Contract Length_Monthly",
+      "importance": 0.0144
+    },
+    {
+      "feature": "Last Interaction",
+      "importance": 0.0129
+    },
+    {
+      "feature": "Contract Length_Annual",
+      "importance": 0.0078
+    },
+    {
+      "feature": "Contract Length_Quarterly",
+      "importance": 0.0056
+    }
+  ],
+  "feature_order": [
+    "Age",
+    "Gender",
+    "Tenure",
+    "Usage Frequency",
+    "Support Calls",
+    "Payment Delay",
+    "Subscription Type",
+    "Contract Length",
+    "Total Spend",
+    "Last Interaction"
+  ],
+  "schema": {
+    "Age": {
+      "type": "numeric",
+      "min": 18.0,
+      "max": 65.0,
+      "default": 42.0,
+      "is_int": true
+    },
+    "Tenure": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 60.0,
+      "default": 33.0,
+      "is_int": true
+    },
+    "Usage Frequency": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 30.0,
+      "default": 15.0,
+      "is_int": true
+    },
+    "Support Calls": {
+      "type": "numeric",
+      "min": 0.0,
+      "max": 10.0,
+      "default": 6.0,
+      "is_int": true
+    },
+    "Payment Delay": {
+      "type": "numeric",
+      "min": 0.0,
+      "max": 30.0,
+      "default": 19.0,
+      "is_int": true
+    },
+    "Total Spend": {
+      "type": "numeric",
+      "min": 100.0,
+      "max": 1000.0,
+      "default": 534.0,
+      "is_int": true
+    },
+    "Last Interaction": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 30.0,
+      "default": 15.0,
+      "is_int": true
+    },
+    "Gender": {
+      "type": "categorical",
+      "options": [
+        "Female",
+        "Male"
+      ],
+      "default": "Female"
+    },
+    "Subscription Type": {
+      "type": "categorical",
+      "options": [
+        "Basic",
+        "Premium",
+        "Standard"
+      ],
+      "default": "Standard"
+    },
+    "Contract Length": {
+      "type": "categorical",
+      "options": [
+        "Annual",
+        "Monthly",
+        "Quarterly"
+      ],
+      "default": "Monthly"
+    }
+  },
+  "dataset_rows": 64374,
+  "churn_rate": 47.37
+}
